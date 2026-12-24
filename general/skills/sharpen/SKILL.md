@@ -1,6 +1,17 @@
 ---
 name: sharpen
-description: "Rewrite a task as an actionable prompt with primary inputs, a method and a test that can catch a wrong result. Use when the goal is clear but success is vague, competing approaches need comparison, or a user asks for a stronger prompt."
+description: "Rewrite a task as an actionable prompt with primary inputs, a method and a test that can catch a wrong result. Use when the goal is clear but success is vague, competing approaches need comparison, or a user asks for a stronger prompt. Do not use when the problem itself is still unclear or has several plausible causes, or to change the outcome the user asked for."
+metadata:
+  skillport:
+    repos:
+      - all
+    category: orchestration
+    tags:
+      - prompting
+      - acceptance-criteria
+      - verification
+    lastReviewed: "2026-12-24"
+  credits: "Lauren Tan, pstack (MIT), https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen"
 ---
 
 # Sharpen
@@ -38,6 +49,13 @@ Avoid creating extra deliverables or inventing numerical targets.
 If asked only for a prompt, stop after the rewrite. If execution is in scope,
 run the checks, recommend an approach based on the results and report any
 untested assumptions. A proposed experiment is still a proposal until run.
+
+## Constraints
+
+- Never change the requested outcome, constraints or deliverable.
+- Never report a proposed test input or experiment as something observed.
+- Set the pass criteria before running the check, and keep them independent of
+  the proposed solution.
 
 ## Example
 

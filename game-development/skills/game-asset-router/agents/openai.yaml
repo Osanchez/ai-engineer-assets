@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Router"
+  short_description: "Send each game asset request to the one skill that fits"
+  default_prompt: "Use $game-asset-router to split this asset request into deliverables, choose one skill for each, and tell me what is missing before any work starts."

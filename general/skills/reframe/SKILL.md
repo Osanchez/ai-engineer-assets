@@ -1,6 +1,17 @@
 ---
 name: reframe
-description: "Turn an informal request or symptom into a precise problem statement. Use when a user asks what something is called, wants a clearer brief, or needs to distinguish several plausible explanations before choosing a fix."
+description: "Turn an informal request or symptom into a precise problem statement. Use when a user asks what something is called, wants a clearer brief, or needs to distinguish several plausible explanations before choosing a fix. Do not use when the problem is already precisely stated, or when the goal is clear and only the method or the test for success is missing."
+metadata:
+  skillport:
+    repos:
+      - all
+    category: orchestration
+    tags:
+      - problem-framing
+      - vocabulary
+      - prompting
+    lastReviewed: "2026-12-24"
+  credits: "Lauren Tan, pstack (MIT), https://github.com/cursor/plugins/tree/main/pstack/skills/reframe"
 ---
 
 # Reframe
@@ -38,6 +49,19 @@ Finish with one reusable prompt in the user's voice. Keep uncertain diagnoses
 conditional. If the user also wants a verification plan, fold it into the
 same prompt. Stop there for a prompt-only request. Otherwise continue with
 the work the user requested.
+
+## Constraints
+
+- Never present a likely cause as established. Leave it open when the evidence
+  fits more than one explanation.
+- Never cite a source you have not opened.
+- Keep the user's voice, constraints and intended outcome in the rewrite.
+
+## Output
+
+- The working term and its meaning, what would distinguish it from the other
+  explanations, the blind spot and one rewritten request.
+- For a vocabulary lesson or design question, the ranked terms come first.
 
 ## Example
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Game Asset Ref"
+  short_description: "Turn an approved picture into a game-ready 3D model on your own Mac"
+  default_prompt: "Use $local-game-asset-ref to turn this reference picture into a game-ready model on this Mac. Run every heavy job through the memory guard and stop for my approval of the picture and of the finished model."

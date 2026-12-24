@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Rig"
+  short_description: "Rig and animate a cleaned character, mount or prop mesh"
+  default_prompt: "Use $game-asset-rig to rig this cleaned mesh and make it move. Check the mesh first, test the joints in motion and stop for my approval before import."

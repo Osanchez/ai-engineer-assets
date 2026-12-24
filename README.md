@@ -3,7 +3,8 @@
 **Reusable agent skills for turning an observation into a decision you can test.**
 
 I build small workflows for the parts of engineering where a convincing answer
-is easy to get and a wrong answer is hard to spot. Each skill stands alone.
+is easy to get and a wrong answer is hard to spot. Each skill installs on its
+own. Some name another skill for the next step and say what to do without it.
 The examples show how I combine them, what I measure and where the evidence ends.
 
 [Browse skills](#skills) · [Run the experiment](#a-fix-that-passes-the-first-two-tests) · [Install one skill](#installation) · [Design notes](#design-notes)
@@ -16,6 +17,30 @@ The examples show how I combine them, what I measure and where the evidence ends
 | General | [Reframe](general/skills/reframe/SKILL.md) | A symptom has several plausible causes | The right terms and the observation that separates them |
 | General | [Sharpen](general/skills/sharpen/SKILL.md) | A task sounds clear but success is hard to verify | A runnable brief with a failure case and a regression check |
 | Game development | [Trace Input Lag](game-development/skills/trace-input-lag/SKILL.md) | A jump or dash feels late | A trace from input to simulation to the first matching frame |
+| Game development | [Game Asset Router](game-development/skills/game-asset-router/SKILL.md) | A request for a game asset doesn't name a pipeline | One matching skill per deliverable, in order, with the paid or local choice recorded |
+| Game development | [Game Asset Ref](game-development/skills/game-asset-ref/SKILL.md) | A 3D model, level layout or icon set needs a picture first | A clean picture, checked by measurement and by eye, for a person to approve |
+| Game development | [Tripo Game Asset Ref](game-development/skills/tripo-game-asset-ref/SKILL.md) | An approved picture must become a model within a triangle limit | A low-poly model from one paid call, with its measurements |
+| Game development | [AAA Game Asset Ref](game-development/skills/aaa-game-asset-ref/SKILL.md) | A close-up hero model justifies the cost | A high-detail model from four approved views, and renders to review |
+| Game development | [Local Game Asset Ref](game-development/skills/local-game-asset-ref/SKILL.md) | A model should be generated on your own Apple Silicon Mac | A cleaned, textured model with no fee per model |
+| Game development | [Game Asset Audio](game-development/skills/game-asset-audio/SKILL.md) | A game needs a new sound effect, voice line or music | A generated sound, held until a person approves it by ear |
+| Game development | [Game Asset Rig](game-development/skills/game-asset-rig/SKILL.md) | A finished mesh needs joints, skin weights or motion | A rigged, animated asset tested in motion before import |
+| Game development | [Foley](game-development/skills/foley/SKILL.md) | You have a recording and need a game sound | Three contrasting variants, measurements and a spectrogram |
+
+Some skills need an account, a key or another program. Their `SKILL.md`
+frontmatter lists this under `metadata`, so you can check before installing.
+
+| Key | What it lists |
+| --- | --- |
+| `requires-env` | Environment variables, such as API keys. Names only, never values |
+| `requires-services` | Outside services, with paid ones marked |
+| `requires-mcp` | MCP servers the agent must be connected to |
+| `requires-tools` | Commands that must be installed |
+| `credits` | Whose work the skill adapts or builds on, with the license and a link |
+
+Items marked `(optional)` add a feature or a fallback. A skill with none of the
+`requires` keys has declared no needs. The skills that call paid services show
+the balance and an estimate, then ask before spending, unless your project's own
+rules already allow it.
 
 ## A fix that passes the first two tests
 
@@ -87,7 +112,9 @@ Try this first.
 
 Round Table is a review protocol. It ships without provider integrations,
 accounts or credentials. External review requires tools and permission in
-the host environment. Offline use produces a solo assessment.
+the host environment. Offline use produces a solo assessment. Some game asset
+skills do include scripts that call a provider with your own key. No skill
+ships with a key.
 
 ## Design notes
 
@@ -97,8 +124,23 @@ the host environment. Offline use produces a solo assessment.
 - Use [the review template](general/skills/ask-round-table/references/decision-record.md)
   to carry decisions across sessions while leaving raw transcripts private.
 - Run `python -m unittest discover -s tests -v` from this repository to check
-  the examples, package layout and local links. These checks cannot measure
-  how well a particular model follows the instructions.
+  the examples, package layout, frontmatter declarations, local links and the
+  skills' own offline tests. Some audio tests need macOS and are skipped
+  elsewhere. These checks cannot measure how well a particular model follows
+  the instructions.
 - Reframe and Sharpen adapt [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack/skills).
-  Both folders retain the upstream MIT license. The review protocol, game
-  development skill and replay example were developed separately.
+  Both folders retain the upstream MIT license.
+- Local Game Asset Ref builds on [trellis2mlx](https://github.com/lyonsno/trellis2mlx)
+  by Noah Lyons, [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) by Microsoft,
+  [DINOv3](https://github.com/facebookresearch/dinov3) by Meta AI and
+  [PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) by the CNR-ISTI Visual
+  Computing Lab, among others. You install them separately, under their own
+  licenses. The skill's Credits section has the full list.
+- The review protocol, the other game development skills and the replay example
+  were developed separately from those projects.
+
+## License
+
+[MIT](LICENSE), except where a folder has its own license file. Reframe and
+Sharpen keep the MIT notice of the work they adapt. Programs and model weights
+that a skill asks you to install keep their own licenses.

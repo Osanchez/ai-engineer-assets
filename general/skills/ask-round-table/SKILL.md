@@ -1,6 +1,16 @@
 ---
 name: ask-round-table
-description: "Organize independent technical review of a difficult decision, failed check or conflict in evidence. Use when a user requests a round table or a project authorizes one. Preview the questions, collect permitted advice and test competing predictions."
+description: "Organize independent technical review of a difficult decision, failed check or conflict in evidence. Use when a user requests a round table or a project authorizes one. Preview the questions, collect permitted advice and test competing predictions. Do not use for routine decisions, for questions you can settle with a direct check, or as permission to contact reviewers or share material."
+metadata:
+  skillport:
+    repos:
+      - all
+    category: review
+    tags:
+      - technical-review
+      - decision-making
+      - second-opinion
+    lastReviewed: "2026-12-24"
 ---
 
 # Ask the Round Table
@@ -74,6 +84,23 @@ decision and next unknown in the agreed location. Resume only a verified
 conversation for the same topic and reviewer. If unavailable, use a fresh
 session with a verified summary and disclose the gap. Keep private session
 details and raw transcripts out of shared files.
+
+## Constraints
+
+- Never send anything the user has not authorized, and never send a variant,
+  follow-up or retry without its own preview.
+- Never count votes as evidence. A measured result outranks any number of
+  agreeing reviewers.
+- Keep the baseline and the original acceptance criterion until a test
+  supports changing the decision.
+
+## Output
+
+- Before sending: the exact draft, recipient, settings and permitted tools.
+- At the end: the decision, observed results, advice used and why, remaining
+  uncertainty and what would reverse the recommendation.
+- Any gap in the review, such as an unavailable reviewer, a timeout or a solo
+  assessment.
 
 ## Example review draft
 

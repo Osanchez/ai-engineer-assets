@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Audio"
+  short_description: "Generate game sounds and hold them until a person approves by ear"
+  default_prompt: "Use $game-asset-audio to turn one game event into a sound. Show the balance and estimate and ask before any paid call, then wait for a person to approve the result by ear."

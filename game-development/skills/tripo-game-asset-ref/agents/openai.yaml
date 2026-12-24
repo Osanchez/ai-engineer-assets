@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tripo Game Asset Ref"
+  short_description: "Turn an approved picture into a low-poly game model"
+  default_prompt: "Use $tripo-game-asset-ref to turn my approved picture into a model within its triangle limit. Show me the balance and price before the paid call, and report what you measured."
