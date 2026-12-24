@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask the Round Table"
+  short_description: "Compare reviewer predictions against a common test"
+  default_prompt: "Use $ask-round-table to prepare an independent review, preview the exact questions and test competing predictions within the permissions I have given."

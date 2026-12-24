@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reframe"
+  short_description: "Name the problem and distinguish plausible causes"
+  default_prompt: "Use $reframe to explain the key term in my example, identify what could change the diagnosis and rewrite my request in my own voice."

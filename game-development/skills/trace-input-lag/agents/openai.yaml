@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace Input Lag"
+  short_description: "Locate the delay between a press and a visible game action"
+  default_prompt: "Use $trace-input-lag to follow one delayed action from input through simulation and rendering. Separate observations from hypotheses and propose a regression check."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sharpen"
+  short_description: "Turn a goal into a prompt with a test for success"
+  default_prompt: "Use $sharpen to rewrite my task with concrete inputs, a practical method and a check that could catch a wrong result."
