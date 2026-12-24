@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Ref"
+  short_description: "Make and check a clean 2D reference picture for image-to-3D"
+  default_prompt: "Use $game-asset-ref to make a reference picture from my source photo. Show me the balance and estimate before any paid call, and wait for my approval of the picture."

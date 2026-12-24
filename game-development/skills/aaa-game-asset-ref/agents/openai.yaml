@@ -1,0 +1,4 @@
+interface:
+  display_name: "AAA Game Asset Ref"
+  short_description: "Make a high-detail 3D asset from four approved views"
+  default_prompt: "Use $aaa-game-asset-ref to make a high-detail model from four approved side views. Show me the balance and price before the paid call, and render it for my review."

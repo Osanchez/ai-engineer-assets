@@ -1,0 +1,4 @@
+interface:
+  display_name: "Foley"
+  short_description: "Turn one recording into three game-ready sound variants"
+  default_prompt: "Use $foley to turn my recording into three variants for one game event. Report what you measured, label what you are guessing, and leave the choice to a person who listens."

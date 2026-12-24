@@ -1,6 +1,8 @@
 ---
 name: reframe
 description: "Turn an informal request or symptom into a precise problem statement. Use when a user asks what something is called, wants a clearer brief, or needs to distinguish several plausible explanations before choosing a fix."
+metadata:
+  credits: "Lauren Tan, pstack (MIT), https://github.com/cursor/plugins/tree/main/pstack/skills/reframe"
 ---
 
 # Reframe

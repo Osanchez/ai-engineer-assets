@@ -1,6 +1,8 @@
 ---
 name: sharpen
 description: "Rewrite a task as an actionable prompt with primary inputs, a method and a test that can catch a wrong result. Use when the goal is clear but success is vague, competing approaches need comparison, or a user asks for a stronger prompt."
+metadata:
+  credits: "Lauren Tan, pstack (MIT), https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen"
 ---
 
 # Sharpen
