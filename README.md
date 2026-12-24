@@ -138,3 +138,9 @@ ships with a key.
   licenses. The skill's Credits section has the full list.
 - The review protocol, the other game development skills and the replay example
   were developed separately from those projects.
+
+## License
+
+[MIT](LICENSE), except where a folder has its own license file. Reframe and
+Sharpen keep the MIT notice of the work they adapt. Programs and model weights
+that a skill asks you to install keep their own licenses.
