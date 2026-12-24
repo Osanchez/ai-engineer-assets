@@ -1,6 +1,16 @@
 ---
 name: trace-input-lag
-description: "Investigate a game action that feels late, inconsistent or ignored. Use when a player reports sluggish controls, a missed jump or a delayed response, and the team needs to separate input handling, simulation, rendering and animation."
+description: "Investigate a game action that feels late, inconsistent or ignored. Use when a player reports sluggish controls, a missed jump or a delayed response, and the team needs to separate input handling, simulation, rendering and animation. Do not use for general frame rate optimization, network latency between players, or tuning controls that already respond on time."
+metadata:
+  skillport:
+    repos:
+      - all
+    category: engineering
+    tags:
+      - game-input
+      - latency
+      - debugging
+    lastReviewed: "2026-12-24"
 ---
 
 # Trace input lag
@@ -55,6 +65,14 @@ trace, the observation that could disprove your diagnosis, and a regression
 check. For repeated trials, report the trial count, median and worst observed
 delay plus missed actions. Label simulated traces clearly. Avoid treating
 a single trial as a distribution.
+
+## Constraints
+
+- Never subtract timestamps from different clocks without calibrating them.
+- Never claim screen latency from frame submission alone.
+- Never drop rejected or missing presses from the count.
+- Change one suspected cause at a time and leave intentional gameplay rules in
+  place.
 
 ## Worked example
 
